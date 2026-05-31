@@ -1,0 +1,2 @@
+# Optimizing-Last-Mile-Delivery-Through-Digital-Self-Service-Technologies
+The study investigates how digital self-service technologies, specifically parcel lockers and PUDO (Pick-Up Drop-Off) points - can be strategically redesigned to improve last-mile delivery efficiency within the Swedish e-commerce ecosystem. This thesis explores that intersection of service design, digital transformation, and sustainable logistics.
